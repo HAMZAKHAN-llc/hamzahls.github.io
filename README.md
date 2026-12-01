@@ -1,0 +1,2 @@
+# hamzahls.github.io
+NO DIRCRIBE THINGS BECOUSE THIS IS OUR FIRST WEB 
